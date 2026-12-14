@@ -1,0 +1,23 @@
+<Configuration>
+  <Target name="My Computer">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="Process_03B.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1631"/>
+          <SignalUID value="2486"/>
+          <SignalUID value="1434"/>
+          <SignalUID value="1680"/>
+          <SignalUID value="2156"/>
+          <SignalUID value="2188"/>
+        </Generic>
+      </Probes>
+    </VI>
+  </Target>
+</Configuration>
